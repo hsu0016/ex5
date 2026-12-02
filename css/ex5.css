@@ -84,8 +84,9 @@ nav a{
 
 /*swiper*/
 .swiper{
-    width: 100%;
+    width: 105%;
     height: 60vh;
+    
 }
 
 .swiper-slide{
@@ -97,7 +98,7 @@ nav a{
 .swiper-slide h1{
     position: absolute;
     top:18%;
-	left:50%;
+	left:47%;
 	transform: translate(-50%, -50%);
 
     font-family: "Moirai One", system-ui;
